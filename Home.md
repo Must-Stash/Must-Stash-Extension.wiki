@@ -7,4 +7,4 @@ Welcome to the Must-Stash wiki!
    => if we want to go down the access-search-history route
 
 3. https://www.youtube.com/watch?v=pT-b2SpFIWo
-   => Excellent video explaining how chrome extensions work at a high level.
+   => Excellent video explaining how chrome extensions work at a high level. -Nat
